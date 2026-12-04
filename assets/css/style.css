@@ -44,8 +44,11 @@ button{font:inherit;cursor:pointer;border:none}
 .heli{position:absolute;top:9vh;left:0;width:110px;animation:heli 38s linear infinite}
 .heli.heli-alt{top:20vh;width:78px;opacity:.75;animation:heliR 52s linear -18s infinite}
 .heli.heli-alt .beam{animation-duration:6.5s;animation-delay:-2s}
-@keyframes heliR{0%{transform:translateX(calc(100vw + 160px)) scaleX(-1)}100%{transform:translateX(-160px) scaleX(-1)}}
-.heli svg{position:relative;width:100%;fill:#0d0b1a;overflow:visible}
+@keyframes heliR{0%{transform:translateX(calc(100vw + 160px))}100%{transform:translateX(-160px)}}
+.heli svg{position:relative;width:100%;fill:#0d0b1a;overflow:visible;transform:scaleX(-1)}
+.heli.heli-alt svg{transform:none}
+.heli > .beam{left:66px}
+.heli.heli-alt > .beam{left:18px}
 .heli svg rect:first-child{transform-origin:60px 5px;animation:rotor .12s linear infinite}
 @keyframes rotor{50%{transform:scaleX(.15)}}
 .heli-light{fill:#fff;animation:beacon 1s infinite}
